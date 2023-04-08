@@ -1,5 +1,5 @@
 - **Unity Quick Start**
-  - [Requirements](/Unity/Requirements/Page)
+  - [Requirements](Unity/Requirements/Page)
   - Plugin Installation
   - Creating and Editing Game Data
 
