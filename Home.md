@@ -1,19 +1,30 @@
-- Unity quick start
-  - Requirements
+- **Unity Quick Start**
+  - [Requirements](Unity/Requirements)
   - Plugin Installation
-  - Creating and editing game data
+  - Creating and Editing Game Data
 
-- Standalone quick start
+- **Standalone Quick Start**
   - Requirements
   - Installation and Updates
-  - Creating and editing game data
+  - Creating and Editing Game Data
 
-- Working with game data  
+- **Online Quick Start**
   - Basics
-  - Creating document type (Entity)
-  - Creating document
-  - Publishing game data
-  - Generating source code (C\#)
-  - Working with source code (C\#)
-- Advanced features
-  - 
+  - Creation and Project Setup
+  - CLI Access to Your Project
+
+- **Working with Game Data**  
+  - Basics
+  - Creating Document Type (Entity)
+  - Creating Document
+  - Publishing Game Data
+  - Generating Source Code (C\#)
+  - Working with Source Code (C\#)
+
+- **Advanced Features**
+  - Command Line Interface (CLI)
+  - Internationalization (i18n) 
+  - Troubleshooting
+    - Working with Logs
+    - Resetting UI Preferences
+  - Game Data Schema
