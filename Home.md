@@ -1,6 +1,6 @@
 - **Unity Quick Start**
-  - [Requirements](Unity/Requirements)
-  - [Plugin Installation](Unity/Plugin_Installation)
+  - Requirements
+  - Plugin Installation
   - Creating and Editing Game Data
 
 - **Standalone Quick Start**
